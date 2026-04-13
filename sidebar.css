@@ -1,0 +1,27 @@
+.side-bar {
+   position: fixed;
+   background-color: white;
+   left: 0;
+   bottom: 0;
+   top: 55px;
+   z-index: 200;
+   
+}
+.side-items:hover {
+  cursor: pointer;
+  background-color: rgb(236, 223, 223);
+  
+}
+.side-items {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 95px;
+  
+  
+}
+.side-items div {
+  font-family: Arial;
+  font-size: 15px;
+}

@@ -1,0 +1,229 @@
+.header {
+   height: 55px;
+   display: flex;
+   flex-direction: raw;
+   position: fixed;
+   z-index: 100;
+   background-color: white;
+   left: 0;
+   right: 0;
+   top: 0;
+   border-bottom-width: 1px;
+   border-bottom-style: solid;
+   border-color: rgb(211, 205, 205);
+}
+.left-section {
+   align-items: center;
+   display: flex;
+}
+.material-icons {
+   margin-left: 20px;
+   margin-right: 20px;
+}
+.youtube-logo {
+   height: 50px;
+   width: 100px;
+}
+.middle-section {
+   flex: 1;
+   margin-left: 70px;
+   margin-right: 50px;
+   justify-content: space-between;
+   display: flex;
+   align-items: center;
+
+}
+.search-bar {
+   height: 30px;
+   flex: 1;
+   border-radius: 2px;
+   border-width: 1px;
+   border-color: rgb(221, 215, 215);
+   border-style: solid;
+   font-size: 16px;
+   box-shadow: inset 1px 2px 3px rgba(0, 0, 0, 0.05);
+   width: 0;
+   
+   
+}
+.search-button-text {
+   position: relative;
+}
+.text {
+   position: absolute;
+   background-color: black;
+   color: white;
+   width: 65px;
+   font-family: Arial;
+   font-size: 14px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   padding-top: 4px;
+   padding-bottom: 4px;
+   opacity: 0;
+   pointer-events: none;
+   transition: opacity 0.3s;
+}
+.search-button-text:hover .text {
+   opacity: 1;
+}
+.voice-button-text {
+   position: relative;
+}
+.text-voice {
+   position: absolute;
+   font-family: Arial;
+   font-size: 12px;
+   background-color: black;
+   color: white;
+   display: flex;
+   justify-content: center;
+   white-space: nowrap;
+   padding-top: 4px;
+   padding-bottom: 4px;
+   opacity: 0;
+   pointer-events: none;
+   transition: opacity 0.3s;
+   
+}
+.voice-button-text:hover .text-voice {
+   opacity: 1;
+}
+
+.search-bar::placeholder {
+   font-size: 14px;
+   font-family: Arial;
+   padding-left: 5px;
+   
+
+}
+.search-icon {
+   height: 15px;
+   margin-top: 2px;
+}
+.search-button {
+   height: 35px;
+   width: 66px;
+   border-width: 1px;
+   border-style: solid;
+   border-color: rgb(240, 240, 240);
+   margin-right: 10px;
+   margin-left: -1px;
+   cursor: pointer;
+   
+   
+}
+.voice-icon {
+   height: 14px;
+   margin-top: 4px;
+
+}
+.voice-button {
+   height: 35px;
+   width: 35px;
+   border-radius: 20px;
+   border: none;
+   background-color: rgb(245, 236, 236);
+   cursor: pointer;
+}
+.right-section {
+   display: flex;
+   align-items: center;
+   cursor: pointer;
+}
+.video {
+   position: relative;
+}
+.video-text {
+   position: absolute;
+   background-color: black;
+   color: white;
+   font-family: Arial;
+   font-size: 14px;
+   padding-top: 4px;
+   padding-bottom: 4px;
+   width: 65px;
+   display: flex;
+   justify-content: center;
+   opacity: 0;
+   pointer-events: none;
+   transition: opacity 0.3s;
+
+}
+.video:hover .video-text {
+   opacity: 1;
+}
+.apps {
+   position: relative;
+}
+.app-text {
+   position: absolute;
+   background-color: black;
+   color: white;
+   font-family: Arial;
+   font-size: 14px;
+   padding-top: 4px;
+   padding-bottom: 4px;
+   width: 65px;
+   display: flex;
+   justify-content: center;
+   opacity: 0;
+   pointer-events: none;
+   transition: opacity 0.3s;
+   
+}
+.apps:hover .app-text {
+   opacity: 1;
+}
+.notifications {
+   position: relative;
+}
+.noti-text {
+   position: absolute;
+   background-color: black;
+   color: white;
+   font-family: Arial;
+   font-size: 14px;
+   padding-top: 4px;
+   padding-bottom: 4px;
+   width: -80px;
+   display: flex;
+   justify-content: center;
+   opacity: 0;
+   pointer-events: none;
+   transition: opacity 0.3s;
+   left: 50%;
+   transform: translateX(-50px);
+   
+}
+.notifications:hover .noti-text {
+   opacity: 1;
+}
+.num {
+   position: absolute;
+   background-color: rgb(218, 15, 15);
+   color: white;
+   top: -3px;
+   right: 15px;
+   border-radius: 50px;
+   font-size: 11px;
+   font-family: Arial;
+   padding-left: 2px;
+   padding-right: 2px;
+   padding-top: 2px;
+   padding-bottom: 2px;
+
+}
+.OBA-PROFILE {
+   height: 40px;
+   width: 40px;
+   border-radius: 50px;
+   margin-right: 10px;
+}
+.container {
+   display: flex;
+}
+
+
+

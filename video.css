@@ -1,0 +1,74 @@
+  
+      .thumbnails {
+        margin-top: 0px;
+        width: 100%;
+        margin-bottom: 10px;
+        
+      }
+      .club {
+        margin-top: 0px;
+        margin-bottom: 2px;
+        font-size: 11px;
+      }
+      .video-info {
+        display: grid;
+        grid-template-columns: 30px 1fr;
+
+      }
+      .mini-photo {
+        height: 30px;
+        border-radius: 100px;
+        width: 100%;
+      }
+      .mini-div {
+        margin-right: 5px;
+      }
+       
+      .description {
+        line-height: 18px;
+        font-weight: bold;
+        margin-top: 0px;
+        margin-bottom: 20px;
+        font-size: 12px;
+      }
+
+      .team {
+        line-height: 2px;
+        margin-bottom: 12px;
+        font-size: 11px;
+      }
+      .view {
+        margin-top: 0px;
+         font-size: 11px;
+      }
+      .title {
+        line-height: 10px;
+        margin-bottom: 12px;
+        font-size: 11px;
+
+      }
+      .video-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        column-gap: 16px;
+        row-gap: 40px;
+      }
+      .photo {
+        position: relative;
+      }
+      .video-timing {
+        position: absolute;
+        background-color: black;
+        color: white;
+        right: 8px;
+        bottom: 20px;
+        font-size: 12px;
+        font-weight: 500px;
+        font-family: Arial;
+        padding-left: 4px;
+        padding-right: 4px;
+        padding-top: 4px;
+        padding-bottom: 4px;
+        border-radius: 3px;
+
+      }
